@@ -157,19 +157,3 @@ An internet connection is required to fetch the dataset.
 ├── cleaned_student_performance.csv   # Output: cleaned dataset
 └── README.md
 ```
-
----
-
-## 📚 Citation
-
-P. Cortez and A. Silva. *Using Data Mining to Predict Secondary School Student Performance.* In Proceedings of 5th Future Business Technology Conference (FUBUTEC 2008), pp. 5–12, Porto, Portugal, April 2008.
-
----
-
-## 📝 License
-
-This project is open source and available under the [MIT License](LICENSE).
-
----
-
-⭐ If you found this project useful, consider giving it a star!
